@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: rxAf1qMNhkOkdQBkde4hPA
-! Version: 202611291953
+! Checksum: NJgy5i4r4OI63ZlprjweCQ
+! Version: 202611300642
 ! Title: EasyList China
-! Last modified: 29 Nov 2026 19:53 UTC
+! Last modified: 30 Nov 2026 06:42 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/easylistchina/
 !
@@ -1320,6 +1320,12 @@ newduba.cn###jq_youxi
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
 !
+||operator65.com^
+||rfi50ystf0.com^
+||58nr3b795t.com^
+||r3qyp7j9t4.com^
+||e9569c4ylc.com^
+||injsbwqug6.com^
 ||p8v8ww8rs.com^
 ||mmawgksv3.com^
 ||7kyqz7yew.com^
