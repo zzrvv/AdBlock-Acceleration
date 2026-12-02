@@ -1,142 +1,142 @@
 {
-  "updatedAt": "2026-12-01T01:22:55.484Z",
+  "updatedAt": "2026-12-02T01:33:13.314Z",
   "files": [
     {
       "file": "AdGuard_Simplified_Domain_Names_Filter.txt",
-      "bytes": 4864184,
-      "mtime": "2026-12-01T01:22:20.173Z",
-      "sha256": "27d126f01f522f3fde4c2212a937d0040d513d8297227553dee39401f0765bc7"
+      "bytes": 4872334,
+      "mtime": "2026-12-02T01:32:36.664Z",
+      "sha256": "37829f4cdfb21f71a7c2706ec8b9f47e9dc5b3974a860e8f1f758be7838122d1"
     },
     {
       "file": "Anti_AD_Easylist.txt",
       "bytes": 2074493,
-      "mtime": "2026-12-01T01:22:20.776Z",
+      "mtime": "2026-12-02T01:32:38.161Z",
       "sha256": "f565c5a22a1f41452f572edf14bd1fbf5acacf22b1afca3be24fa408bcc1e616"
     },
     {
       "file": "EasyList_China.txt",
-      "bytes": 496373,
-      "mtime": "2026-12-01T01:22:20.875Z",
-      "sha256": "a0295ba2f027c5c2f6bd007224b3b59300420e4b10708eb7a55211d4466a36bc"
+      "bytes": 496681,
+      "mtime": "2026-12-02T01:32:39.266Z",
+      "sha256": "4329bf2362a08fca5599f22751259c98ae0dbb1d16265982dd841c4cc7725366"
     },
     {
       "file": "EasyPrivacy.txt",
-      "bytes": 1525735,
-      "mtime": "2026-12-01T01:22:21.001Z",
-      "sha256": "d6bd9ea11b7192028b60d5a888f596fb62a9ef27902945cb0ce76a3a99f821ac"
+      "bytes": 1525760,
+      "mtime": "2026-12-02T01:32:39.346Z",
+      "sha256": "43a79ef35d3b9d584c980d0f6058963acd7d29f427ccd3c5593a45d481bf520e"
     },
     {
       "file": "HalfLife.txt",
       "bytes": 599854,
-      "mtime": "2026-12-01T01:22:33.346Z",
+      "mtime": "2026-12-02T01:32:51.827Z",
       "sha256": "53a81041ce2d674acf8f75e865915799fc091095b420cf858beb7e80e613f745"
     },
     {
       "file": "CJX's_Annoyance_List.txt",
       "bytes": 56906,
-      "mtime": "2026-12-01T01:22:46.370Z",
+      "mtime": "2026-12-02T01:33:04.439Z",
       "sha256": "ebf51c08077d48dfeb09f6436c20ee4c99ddfa0a17401e5160d88a9b2662f1b9"
     },
     {
       "file": "Xinggsf_rule.txt",
       "bytes": 28271,
-      "mtime": "2026-12-01T01:22:46.465Z",
+      "mtime": "2026-12-02T01:33:04.506Z",
       "sha256": "6b8689841aeac8b2c08082e6f22772c310559a4bfed78e18c0bd3d3a6a07492d"
     },
     {
       "file": "Xinggsf_mv.txt",
       "bytes": 6533,
-      "mtime": "2026-12-01T01:22:46.585Z",
+      "mtime": "2026-12-02T01:33:04.610Z",
       "sha256": "1165b91dd489b438c1d99de65c259d15cf5c406b2d8bfcebdb3aa794f129ebf8"
     },
     {
       "file": "Fanboy-social.txt",
       "bytes": 407169,
-      "mtime": "2026-12-01T01:22:48.552Z",
-      "sha256": "b1eba5a07aa34fae52efe371737a933008f4424bc1a938d8cde2f39bc5e647e1"
+      "mtime": "2026-12-02T01:33:05.906Z",
+      "sha256": "99c9f461085b51af98f9da23f31173bf972c065f9ee63511b8f1805afc30c4fd"
     },
     {
       "file": "ADgk.txt",
       "bytes": 359468,
-      "mtime": "2026-12-01T01:22:48.705Z",
+      "mtime": "2026-12-02T01:33:06.007Z",
       "sha256": "4f638ae80d54a062c01275c972f8a4cbc5ab83084acccd9e28f249fdb89d72e8"
     },
     {
       "file": "ds_hosts.txt",
       "bytes": 49407,
-      "mtime": "2026-12-01T01:22:48.819Z",
+      "mtime": "2026-12-02T01:33:06.092Z",
       "sha256": "061f79539890ca296f6492a0687b4b6eca780544da9b437756e881291214788e"
     },
     {
       "file": "1024_hosts.txt",
       "bytes": 89085,
-      "mtime": "2026-12-01T01:22:48.931Z",
+      "mtime": "2026-12-02T01:33:06.156Z",
       "sha256": "d98a3dbc555523531346fee5d41e88a442d4734315681d5258997bc8510e49df"
     },
     {
       "file": "iPv4_hosts.txt",
       "bytes": 473178,
-      "mtime": "2026-12-01T01:22:49.102Z",
+      "mtime": "2026-12-02T01:33:06.255Z",
       "sha256": "0c7422f2f0d7a47a94db562b1a7088fc538039743b4b6b9dff1f9c7770eec746"
     },
     {
       "file": "Steven_hosts",
       "bytes": 2460385,
-      "mtime": "2026-12-01T01:22:49.220Z",
+      "mtime": "2026-12-02T01:33:06.308Z",
       "sha256": "e81e4f7c7bdbca3038eddefb35e32059929a8386be0a317f9f5d86a5bf68e35a"
     },
     {
       "file": "Hblock_hosts",
-      "bytes": 14361884,
-      "mtime": "2026-12-01T01:22:49.603Z",
-      "sha256": "bcfa98c2e8e632c511d19b11ae4aa4a8862a9634faa913a181919a3677b7d37a"
+      "bytes": 14438370,
+      "mtime": "2026-12-02T01:33:06.705Z",
+      "sha256": "bd11ebe53ec4c85b1455a67b47cdd33ed6a43481bb5fd1aa6d613d94587c2261"
     },
     {
       "file": "antiadblockfilters.txt",
       "bytes": 72740,
-      "mtime": "2026-12-01T01:22:49.723Z",
-      "sha256": "585be35252dd30ed4077a6db62ff62a804f6b8846af352112353d4386a958aac"
+      "mtime": "2026-12-02T01:33:07.562Z",
+      "sha256": "4e4ccda0ea49019bfe5c928f1fd7230e8713327e9b439303ba97472b57d592a2"
     },
     {
       "file": "fanboy-annoyance.txt",
       "bytes": 2190762,
-      "mtime": "2026-12-01T01:22:50.241Z",
+      "mtime": "2026-12-02T01:33:07.851Z",
       "sha256": "a803c7942d409d316ff17882058dd5f5902143a740bb3aa5d12052021bf64e41"
     },
     {
       "file": "AdGuard_Chinese_Filter.txt",
-      "bytes": 717875,
-      "mtime": "2026-12-01T01:22:51.410Z",
-      "sha256": "5bb525497f51e6c3cb670201ba7f0ae768e6c8cf2c56b92dd1ce3ead2b7009cc"
+      "bytes": 718286,
+      "mtime": "2026-12-02T01:33:09.740Z",
+      "sha256": "b81568a2a4dafc17dc9ab6da81c64d7a9b6e1208984bfddd5ed2f97678363c67"
     },
     {
       "file": "uBlock_filters.txt",
       "bytes": 462667,
-      "mtime": "2026-12-01T01:22:51.545Z",
+      "mtime": "2026-12-02T01:33:09.792Z",
       "sha256": "2fea8ca57a2355fe1e6e9c7512741540d5054e6fe9821bcdf5f6133ac212c968"
     },
     {
       "file": "AWAvenue_Ads_Rule.txt",
       "bytes": 23771,
-      "mtime": "2026-12-01T01:22:51.660Z",
+      "mtime": "2026-12-02T01:33:09.871Z",
       "sha256": "9c7204be5180e33ed97d2f7b8dc9fc1b61e6aabdaafa149ed9165636294f7f7b"
     },
     {
       "file": "AdGuard_Base_Filter.txt",
-      "bytes": 6580633,
-      "mtime": "2026-12-01T01:22:52.544Z",
-      "sha256": "39e84b05971f0c8f49ad405df79b6e10e26bb3de20f48f0121318cd673bfc771"
+      "bytes": 6591437,
+      "mtime": "2026-12-02T01:33:11.209Z",
+      "sha256": "c01d155452912c6c4a27ea5223f8e7f21e76c9685ffa72118c3918ac565a3576"
     },
     {
       "file": "AdGuard_Mobile_Ads_Filter.txt",
-      "bytes": 533769,
-      "mtime": "2026-12-01T01:22:53.147Z",
-      "sha256": "643d3429f2296ce1d893b4cf5ccbf43c31f4e494145f627cb674059cbf35eecd"
+      "bytes": 533960,
+      "mtime": "2026-12-02T01:33:12.677Z",
+      "sha256": "3629dfce88dc897c43a92e769b7cdf214858d9b300d9bc806403f8511f54876a"
     },
     {
       "file": "kill-baidu-ad.txt",
       "bytes": 3447,
-      "mtime": "2026-12-01T01:22:53.278Z",
+      "mtime": "2026-12-02T01:33:12.777Z",
       "sha256": "c17db074539b9fe03678d124d9c35fcb26f0ed67adb422c42ed85189bd879ae9"
     }
   ]
