@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612061951
+! Version: 202612070647
 ! Title: EasyPrivacy
-! Last modified: 06 Dec 2026 19:51 UTC
+! Last modified: 07 Dec 2026 06:47 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 96889b9c6ac16b008a2054ebfaef3b291646f6d5
+! Commit: c7aa55aca9580e9e19bee5b74486b536e21a04b2
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7555,6 +7555,7 @@ omni.soundestlink.com$image
 ||drydrum.com^
 ||dryerwasher.com^
 ||dualping.com^
+||duckshelf.com^
 ||duetcode.com^
 ||dusthorses.com^
 ||dustydime.com^
@@ -7587,6 +7588,7 @@ omni.soundestlink.com$image
 ||effulgenttempest.com^
 ||eggexperts.com^
 ||eggrecipe.com^
+||eightcolor.com^
 ||eightgreens.com^
 ||eighthlayer.net^
 ||elasticchange.com^
@@ -13595,6 +13597,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||terabox.fun/api/getsyscfg?*web_share_ads_adsterra_config
 ||terrific.live/shopify-analytics-sdk.min.js
 ||test.takedwn.ws^
+||tgalileo.com/collect
 ||th.bing.com/th/*&riu=$image,third-party
 ||the-group.net/aether/
 ||themesltd.com/online-users-counter/$third-party
