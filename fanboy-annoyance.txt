@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: P7BRZreqpAZIDhboIE6qMA
-! Version: 202612072200
+! Checksum: /StQtAei9qlFlx/PHmRr3w
+! Version: 202612081200
 ! Title: Fanboy's Annoyance List
-! Last modified: 2026-12-07 22:00 UTC
+! Last modified: 2026-12-08 12:00 UTC
 ! Expires: 9 days (update frequency)
 ! Homepage: https://easylist.to/
 ! License: http://creativecommons.org/licenses/by/3.0/
@@ -15785,6 +15785,7 @@ inyminy.com##.menu-menu4_home-container
 theshovel.com.au##.menu-social-menu-container
 arabnews.com##.meta-area
 smashingmagazine.com##.meta-box--share
+washingtonexaminer.com##.meta-row
 cleaner.com##.meta__share
 thejournal.ie##.metadata-csp-comments-share-container
 cryptoreporter.info##.mh-share-buttons
@@ -35011,6 +35012,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ||cookies-spravne.cz^$third-party
 ||cookies.fo^$third-party
 ||cookies.innershed.co.uk^
+||cookies.lenus.io^
 ||cookiescript.info^$third-party
 ||cookiesmaster.pl^$third-party
 ||cookiespool.com^$third-party
@@ -49869,6 +49871,7 @@ wbez.org##.Form-newsletter-wrapper
 meforum.org##.GLSideBarSlider
 autonomous.ai##.GetRewardsBlock_GetRewardsBlock__3tHaD
 nyctourism.com##.GlobalFooter_newsletterWrapper__esEla
+hagerty.com##.GridCTACard_grid-card-cta__col__O2d7H
 decrypt.co##.GridItem.hEYXVm.sc-39129d7e-1
 thefinancialdiet.com##.Hd__banner
 sfstandard.com##.Header_newslettersButton__8p0gX
@@ -51835,6 +51838,7 @@ theenergymix.com##.weekender-green
 theenergymix.com##.weekender-white
 theconsensus.dev##.weekly-cta
 health.harvard.edu##.welcome-popup
+washingtonexaminer.com##.wex-single-newsletters
 whispersinthecorridors.in##.wh-share-box
 dictionary.com##.widget
 a16z.com##.widget--subscribe
@@ -52001,6 +52005,7 @@ topgear.com##[data-testid="NewsletterFooter"]
 reuters.com##[data-testid="NewsletterSignupCard"]
 bonappetit.com##[data-testid="NewsletterSubscribeFormWrapper"]
 businesstimes.com.sg##[data-testid="article-inside-btg-newsletter-component"]
+hagerty.com##[data-testid="fixed-footer-banner"]
 sifted.eu##[data-testid="in-house-ad-climatetech"]
 sportsline.com,theinfatuation.com##[data-testid="newsletter"]
 thurrott.com##[data-thurrott-layout-section-footer-section="newsletter"]
