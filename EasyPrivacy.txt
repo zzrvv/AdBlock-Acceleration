@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612162338
+! Version: 202612170446
 ! Title: EasyPrivacy
-! Last modified: 16 Dec 2026 23:38 UTC
+! Last modified: 17 Dec 2026 04:46 UTC
 ! Expires: 4 days (update frequency)
-! Commit: b1cf732a26fd29d599de6bca453df000cdec6800
+! Commit: dbc03b8987e09bbbb6038bb282b22a172208bf58
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -8362,6 +8362,7 @@ omni.soundestlink.com$image
 ||mimosamajor.com^
 ||mincharge.com^
 ||mindfulgem.com^
+||minedcoins.com^
 ||mineinvoice.com^
 ||minibilling.com^
 ||minorcattle.com^
@@ -8403,6 +8404,7 @@ omni.soundestlink.com$image
 ||muddledaftermath.com^
 ||muddledmemory.com^
 ||muddlingthroughcode.com^
+||muleoutlaw.com^
 ||mundanenail.com^
 ||mushroomgods.com^
 ||mushywaste.com^
@@ -8836,6 +8838,7 @@ omni.soundestlink.com$image
 ||rememberdiscussion.com^
 ||remixbistro.com^
 ||remixslot.com^
+||remoterange.com^
 ||rentinfinity.com^
 ||rentinfrared.com^
 ||rentpenny.com^
@@ -9655,6 +9658,7 @@ omni.soundestlink.com$image
 ||wellgroomedapparel.com^
 ||wellgroomedhydrant.com^
 ||wellscopy.com^
+||wentasunder.com^
 ||westsideglobe.com^
 ||whimsicalcanyon.com^
 ||whimsicalgrove.com^
