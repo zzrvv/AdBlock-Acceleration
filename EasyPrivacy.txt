@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612180417
+! Version: 202612181204
 ! Title: EasyPrivacy
-! Last modified: 18 Dec 2026 04:17 UTC
+! Last modified: 18 Dec 2026 12:04 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 63aa611c157472fb840ee9527f539e75396a9c77
+! Commit: 1363a732cc10296056295705a6de121ec3bd6db1
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -12476,6 +12476,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||k.streamrail.com^
 ||k5a.io/?i=
 ||kalstats.kaltura.com^
+||kameleoon.io/active-script/event?
 ||kameleoon.io/visit/
 ||kbb.com/partner/$third-party
 ||kelkoogroup.net/st?
