@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612201137
+! Version: 202612201648
 ! Title: EasyPrivacy
-! Last modified: 20 Dec 2026 11:37 UTC
+! Last modified: 20 Dec 2026 16:48 UTC
 ! Expires: 4 days (update frequency)
-! Commit: cb69240c453abd77a8efe650cd23426da1f81b6e
+! Commit: a48bd1345636529ffe2735c08a90598f045d550f
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7429,6 +7429,7 @@ omni.soundestlink.com$image
 ||crowdedmass.com^
 ||cruisetourist.com^
 ||crunchcontrol.com^
+||cryptcal.com^
 ||crypticgenius.com^
 ||crystalboulevard.com^
 ||crystaldewfarm.com^
@@ -7571,6 +7572,7 @@ omni.soundestlink.com$image
 ||dq95d35.com^
 ||dragcal.com^
 ||dragonbats.com^
+||dragonlace.net^
 ||dragontamer.net^
 ||drainpaste.com^
 ||dramajib.com^
