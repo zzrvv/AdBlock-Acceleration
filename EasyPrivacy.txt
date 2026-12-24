@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612241316
+! Version: 202612242224
 ! Title: EasyPrivacy
-! Last modified: 24 Dec 2026 13:16 UTC
+! Last modified: 24 Dec 2026 22:24 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 0c41fb50c0befac4dcd6c9a02c86dc14d5e0407d
+! Commit: 28a5f5f8266f2e465029ef39c63f64d3b87fb1e7
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7880,6 +7880,7 @@ omni.soundestlink.com$image
 ||friendlycrayon.com^
 ||friendlyfold.com^
 ||friendlylook.com^
+||friskyfever.com^
 ||frogator.com^
 ||fronttoad.com^
 ||frozekitchen.com^
@@ -7893,7 +7894,9 @@ omni.soundestlink.com$image
 ||fumblingform.com^
 ||functionalcrown.com^
 ||functionalfeather.com^
+||fundguidebook.com^
 ||funkpit.com^
+||funnyhobby.com^
 ||funoverbored.com^
 ||funoverflow.com^
 ||funtoyplanet.com^
@@ -8948,6 +8951,7 @@ omni.soundestlink.com$image
 ||rollconnection.com^
 ||roosteasy.com^
 ||roseincome.com^
+||rotproof.com^
 ||rottenray.com^
 ||routebug.com^
 ||rovememoirs.com^
@@ -9098,6 +9102,7 @@ omni.soundestlink.com$image
 ||shockinggrass.com^
 ||shockingship.com^
 ||shoeboxclubhouse.com^
+||showntour.com^
 ||showsteel.com^
 ||shredform.com^
 ||shredquiz.com^
@@ -9673,6 +9678,7 @@ omni.soundestlink.com$image
 ||vocalsure.com^
 ||voicepins.com^
 ||voicewinds.com^
+||voidcolor.com^
 ||voidgoo.com^
 ||volatileprofit.com^
 ||volatilevessel.com^
@@ -17041,6 +17047,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||log.hypebeast.com^
 ||log.klook.com^
 ||log.quora.com^
+||log.shortbread.analytics.console.aws.a2z.com^
+||log.shortbread.console.api.aws^
 ||log.snapdeal.com^
 ||log.strawpoll.com^
 ||log.webnovel.com^
@@ -17981,6 +17989,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||toms.com/*/FacebookCAPI-Event
 ||toms.com/*/PinterestCAPI-Event
 ||tongji-res.meizu.com^
+||tools.shortbread.analytics.console.aws.a2z.com^
+||tools.shortbread.panorama.console.api.aws^
 ||top.gg/api/auctions/i
 ||top.wn.com^
 ||torbobit.net/js/analytics/
@@ -18623,6 +18633,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||nyxcosmetics.com/IZ/PXLZNv2dn4/init.js
 ||octopart.com/kdRQnL15/init.js
 ||oshkosh.com/0F3091f3/init.js
+||pix11.com/CvbtpUrj/init.js
 ||priceline.com/9aTjSd0n/init.js
 ||ralphlauren.com^*/init.js
 ||realtor.com/rdc_user_check/init.js
@@ -57090,6 +57101,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 @@||datadome.monster.com.first-party-js.datadome.co^$script,domain=monster.com
 @@||dc.services.visualstudio.com/v2/track$xmlhttprequest,domain=aiskillsnavigator.microsoft.com
 @@||dd.auspost.com.au/tags.js$script,~third-party
+@@||dd.blackhawknetwork.com/tags.js$script,domain=kegsteakhouse.cashstar.com
 @@||dekra-akademie.de/resource/*/eCom_FrontendV3/assets/js/gtm.js$~third-party
 @@||delta.com/dlhome/ruxitagentjs$~third-party
 @@||dishtv.in/scripts/adobeAnalytics.js$~third-party
