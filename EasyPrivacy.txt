@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612270438
+! Version: 202612271234
 ! Title: EasyPrivacy
-! Last modified: 27 Dec 2026 04:38 UTC
+! Last modified: 27 Dec 2026 12:34 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 77936e13c1eb85747017cd39178e2d70b9aa03bd
+! Commit: 85c3e02b4072e49e8160a1e438d0dbcd25cda625
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7055,6 +7055,7 @@ omni.soundestlink.com$image
 ||beancontrol.com^
 ||beandelight.com^
 ||beastbook.net^
+||beasthabits.com^
 ||beautifulrope.com^
 ||beautylulu.com^
 ||becomemummy.com^
@@ -7340,6 +7341,7 @@ omni.soundestlink.com$image
 ||cloudhustles.com^
 ||cloudjumbo.com^
 ||cloudninefresh.com^
+||cloudroute.net^
 ||clovehall.com^
 ||cloverkeys.com^
 ||clumsycar.com^
@@ -8720,6 +8722,7 @@ omni.soundestlink.com$image
 ||planebasin.com^
 ||plantcourse.com^
 ||plantscafe.net^
+||playdynamo.com^
 ||playerhappy.com^
 ||playerscache.com^
 ||playfulriver.com^
